@@ -23,5 +23,5 @@
 
 ## **Circuit**
 
-![LED Circuit](Images/004 Picture.jpg)
+[![LED Circuit](Images/004 Picture.jpg)](https://github.com/Lerb73/Telementary-Data-System/blob/e2b28536cb7096dc24ac9b62bcd02228312f0786/Images/004%20Picture.jpg)
   
