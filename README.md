@@ -6,7 +6,7 @@ My experience learning electrical engineering from the ground up; with the end g
       [x]  1- Functioning LED circuit 
       [x]  2- Switchable LED circuit 
       [x]  3- Switchable LED circuit with a capacitor for power gradient after power source disconnection 
-      [o]  4- Blinking LED using Arduino ESP32
+      [x]  4- Blinking LED using Arduino ESP32
       [o]  5- Variable-Brightness LED using a Knob and Arduino ESP32
       [o]  6- Voltage measurement unit using Arduino ESP32
       [o]  7- Read Atmospheric Pressure using a Barometer and Arduino ESP32
